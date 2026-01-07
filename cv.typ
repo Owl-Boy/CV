@@ -124,6 +124,12 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
 - The presentation was on the paper of the same title by _Orna Kupferman_ and _Gal Vardi_. These model multi agent systems in which agents can only view the parts of the system that they own, then moves on to discuss their version of strategies based only on parts of a plat as seen by a player in her own region. This was given as a part of the Games on Graphs course.
 
 #extracurriculars(
+  activity: "Why Mathematicans are Programming and Programmers are doing Homotopy Theory",
+  dates: [_Nov 2025_]
+)
+- This was given as a pre-thesis semiar at CMI, as a log for the studies that I had done throughout the semester and to talk about the goal of the upcoming thesis.
+
+#extracurriculars(
   activity: "Introduction to Type Theory",
   dates: [_Nov 2025_]
 )

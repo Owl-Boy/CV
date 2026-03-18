@@ -17,8 +17,8 @@
   email: email,
   github: github,
   phone: phone,
-  accent-color: "#26428b",
-  font: "New Computer Modern",
+  accent-color: "#286983",
+  font: "Libertinus Serif",
   paper: "us-letter",
   author-position: left,
   personal-info-position: left,
@@ -47,8 +47,10 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
   dates: dates-helper(start-date: "Aug 2024", end-date: "May 2026"),
   degree: "Master's of Science, Computer Science",
 )
-- Cumulative GPA: 8.75 \/10 (After First Year) | Shriram Scholarship and Stipend
-- *Relevant Courses*:Algebraic Automata Theory, Topics in Set Theory, Software Verification and Analysis, Introduction to Concurrent Programming, Measure Theoretic Probability, Finite Model Theory, Weighted Automata, Martingale Theory, Games on Graphs.
+- *Cumulative GPA*: 8.90 \/10 (After First 3 Semesters) | Shriram Scholarship and Stipend
+- *Foundational Maths Courses*: Set Theory, Finite Model Theory, Homotopy Type Theory and Model Theory.
+- *Other Relevant Courses*: Algebraic Automata Theory, Software Verification and Analysis, Introduction to Concurrent Programming, Measure Theoretic Probability, Weighted Automata, Martingale Theory and Games on Graphs.
+- It is also during my Master's that I completed reading _Category Theory in Context_ by Emily Riehl.
 
 #edu(
   institution: "Chennai Mathematical Institute",
@@ -56,8 +58,9 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
   dates: dates-helper(start-date: "Aug 2021", end-date: "May 2024"),
   degree: "Bachelor's of Science, Computer Science and Mathematics",
 )
-- Cumulative GPA: 7.32\/10 | Shriram Scholarship and Stipend
-- *Relevant Courses*:Proofs and Types, Interactive Theorem Proving in Coq, Logic, Logic Automata and Games, Theory of Computation, Complexity Theory, Timed Automata, Infinite State Verification, Implementation of Functional Programming Languages, Topology, Probability Theory.
+- *Cumulative GPA*: 7.32\/10 | Shriram Scholarship and Stipend
+- *Foundational Maths Courses*: Proofs and Types, Interactive Theorem Proving in Coq, Logic and Topology.
+- *Other Relevant Courses*: Logic Automata and Games, Theory of Computation, Complexity Theory, Timed Automata, Infinite State Verification, Implementation of Functional Programming Languages, Probability Theory and Functional Programming in Haskell.
 
 == Work Experience
 
@@ -68,23 +71,35 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
   dates: dates-helper(start-date: [_May 2024_], end-date: [_July 2024_]),
 )
 - Studied notions of conformance in time petri nets, measuring the distance between a time petri net and a desired timed language. I then gave an algorithm to edit the model in order to decrease the distance between it and the desired language.
-  
+
+#work(
+  title: "Implementation of Real Numbers in Agda",
+  location: "Chennai, India",
+  company: "Chennai Mathematical Institute",
+  dates: dates-helper(start-date: [_Aug 2025_], end-date: [_Apr 2026_]),
+)
+- This is my Master's thesis project which I am doing under the supervision of Prof. S.P. Suresh.
+- The first half of the project (_Aug 2025 $dash.en$ Nov 2025_) involved reading the HoTT book (Foundations and Real Numbers). The second half of the project involved implementing the Dedekind and Cauchy Real numbers in Agda using the 1Lab library to add homotopy type theory constructs.
+
 == Teaching Assistance
 
-- #work(
-  title: "Introduction to Programming in Haskell Course",
+#extracurriculars(
+  activity: "Introduction to Programming in Haskell",
   dates: dates-helper(start-date: [_Aug 2025_], end-date: [_Nov 2025_]),
 )
-- #work(
-  title: "Theory of Computation Course",
+
+#extracurriculars(
+  activity: "Theory of Computation",
   dates: dates-helper(start-date: [_Aug 2024_], end-date: [_Nov 2024_]),
 )
-- #work(
-  title: "Programming Language Concepts",
+
+#extracurriculars(
+  activity: "Programming Language Concepts",
   dates: dates-helper(start-date: [_Jan 2024_], end-date: [_Apr 2024_]),
 )
-- #work(
-  title: "Theory of Computation Course",
+
+#extracurriculars(
+  activity: "Theory of Computation",
   dates: dates-helper(start-date: [_Aug 2023_], end-date: [_Nov 2023_]),
 )
 
@@ -101,6 +116,8 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
   dates: [_Aug 2022 --- present_]
 )
 - I have been making notes over the past 4 years as a CMI student, these are based on the course material taught in classes and form other places I have seen (liked books and research papers). The can be found #link("https://owl-boy.github.io/Notes/")[here].
+
+#pagebreak()
 
 == Reading Clubs
 #extracurriculars(

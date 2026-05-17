@@ -37,7 +37,7 @@
 * #generic-one-by-two(left: "", right: "")
 */
 == Summary
-I’m a second-year M.Sc. student at Chennai Mathematical Institute interested in foundational mathematics, specifically Set Theory, Category Theory, Type Theory and Logic. Other interest include Automata theory, Probability Theory and Topology. I am also interested in teaching and math education.
+I’m a second-year M.Sc. student at Chennai Mathematical Institute interested in foundational mathematics, specifically Set Theory, Category Theory, Model Theory, (Homotopy) Type Theory and Logic. Other interest include Automata theory, Probability Theory and Topology. I am also interested in teaching and math education.
 
 == Education
 
@@ -76,10 +76,10 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
   title: "Implementation of Real Numbers in Agda",
   location: "Chennai, India",
   company: "Chennai Mathematical Institute",
-  dates: dates-helper(start-date: [_Aug 2025_], end-date: [_Apr 2026_]),
+  dates: dates-helper(start-date: [_Aug 2025_], end-date: [_May 2026_]),
 )
 - This is my Master's thesis project which I am doing under the supervision of Prof. S.P. Suresh.
-- The first half of the project (_Aug 2025 $dash.en$ Nov 2025_) involved reading the HoTT book (Foundations and Real Numbers). The second half of the project involved implementing the Dedekind and Cauchy Real numbers in Agda using the 1Lab library to add homotopy type theory constructs.
+- The first half of the project (_Aug 2025 $dash.en$ Nov 2025_) involved reading the HoTT book (Foundations and Real Numbers). The second half (_Jan 2026 $dash.en$ Apr 2026_) of the project involved implementing the Dedekind and Cauchy Real numbers in Agda using the 1Lab library to add homotopy type theory constructs.
 
 == Teaching Assistance
 
@@ -122,7 +122,7 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
 == Reading Clubs
 #extracurriculars(
   activity: "Category Theory",
-  dates: [_Aug 2025 --- present_],
+  dates: [_Aug 2025 --- Apr 2026_],
 )
 - A reading group, covering the book "Category Theory" by _Steve Awodey_ led by a friend and I in CMI.
 
@@ -133,6 +133,12 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
 - A reading group led by a friend and I discussing various topics in Automata Theory in CMI.
 
 == Presentations
+
+#extracurriculars(
+  activity: "Dedekind Reals : A constructive implementation in Agda",
+  dates: [_May 2026_]
+)
+- This was given as my thesis-defense, about my work on implementing the Dedekind Reals in Cubical Agda, using the 1Lab library, under the supervision of Prof. S P Suresh.
 
 #extracurriculars(
   activity: "Perspective Games",

@@ -4,7 +4,7 @@
 #let name = "Shubh Sharma"
 #let location = "Chennai, India"
 #let email = "shubhsharma@cmi.ac.in"
-#let github = "github.com/Owl-Boy"
+#let github = "gitlab.com/Owl_Boy"
 #let phone = "+91 8850873712"
 
 #show: resume.with(

@@ -47,10 +47,10 @@ I’m a second-year M.Sc. student at Chennai Mathematical Institute interested i
   dates: dates-helper(start-date: "Aug 2024", end-date: "May 2026"),
   degree: "Master's of Science, Computer Science",
 )
-- *Cumulative GPA*: 8.90 \/10 (After First 3 Semesters) | Shriram Scholarship and Stipend
+- *Cumulative GPA*: 9.25 \/10 | Shriram Scholarship and Stipend
 - *Foundational Maths Courses*: Set Theory, Finite Model Theory, Homotopy Type Theory and Model Theory.
 - *Other Relevant Courses*: Algebraic Automata Theory, Software Verification and Analysis, Introduction to Concurrent Programming, Measure Theoretic Probability, Weighted Automata, Martingale Theory and Games on Graphs.
-- It is also during my Master's that I completed reading _Category Theory in Context_ by Emily Riehl.
+- It is also during my Master's that I completed reading _Category Theory in Context_ by Emily Riehl, and the HoTT book.
 
 #edu(
   institution: "Chennai Mathematical Institute",
